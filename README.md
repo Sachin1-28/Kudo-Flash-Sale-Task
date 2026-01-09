@@ -12,9 +12,9 @@ npm install
 ### 2. Environment Variables
 Create a `.env.local` file with the following: (Note: If you want you can use your own credentials of this for testing)
 ```env
-// MONGO_URI = "mongodb+srv://netflixpgsn:netflixpgsn@cluster0.xcndh.mongodb.net"
-// KV_REST_API_TOKEN = "AdCaAAIncDE3MjA3NzIyZTQ1Yjk0NGQ3OTllN2Q0MGM5Y2JlNjlmOXAxNTM0MDI"
-// KV_REST_API_URL = "https://shining-fowl-53402.upstash.io"
+// MONGO_URI = "mongodb+srv:"
+// KV_REST_API_TOKEN = ""
+// KV_REST_API_URL = ""
 ```
 
 ### 3. Seed Database
